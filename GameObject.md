@@ -1,4 +1,4 @@
-A GameObject represents an object in the game world, and has similar properties to Unity's own GameObject.
+A GameObject represents an object in the game world, and has similar properties to Unity's own GameObject. To get or create a game object, check out the [[game|Globals#game]] global and its `getGameObject`/`createGameObject` methods.
 
 ## Methods
 
