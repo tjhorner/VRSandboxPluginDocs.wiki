@@ -23,6 +23,20 @@ end
 
 Exactly the same as `setColor(r, g, b)` except with an alpha layer value.
 
+### `GameObject.setTextureImage(imagePath)` -> void
+
+Set the texture of the GameObject's [Material](https://docs.unity3d.com/ScriptReference/Material.html) to an image with the path relative to your plugin directory. For example, if your plugin is located in `[game_root]/CoolPlugin/main.lua`, it will load images from `[game_root]/CoolPlugin`, so you should package the images with the plugin when you upload to the Steam Workshop.
+
+#### Example
+
+```lua
+-- Create a cube
+local cube = game.createPrimitive("Good cube", "Cube")
+
+-- Set its texture to texture.png
+cube.setTextureImage("texture.png")
+```
+
 ## Properties
 
 ### `GameObject.name` -> string
