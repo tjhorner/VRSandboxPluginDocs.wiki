@@ -1,1 +1,1 @@
-Welcome to the documentation for VR Sandbox plugins.
+Welcome to the documentation for VR Sandbox plugins. To quickly get started, I recommend you check out the [[Globals]] page for a list of available global objects.
