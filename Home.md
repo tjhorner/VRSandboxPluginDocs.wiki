@@ -1,1 +1,1 @@
-Welcome to the documentation for CAH Creator plugins.
+Welcome to the documentation for VR Sandbox plugins.
