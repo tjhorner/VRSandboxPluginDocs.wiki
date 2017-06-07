@@ -29,6 +29,10 @@ Exactly the same as `setColor(r, g, b)` except with an alpha layer value.
 
 The GameObject's name.
 
+### `GameObject.color` -> float[]
+
+The GameObject's color, represented by four floats (r, g, b, a) from 0 to 1.
+
 ### `GameObject.transform` -> string
 
 A string representation of the GameObject's transform, in the format `{X} {Y} {Z}`.
@@ -40,3 +44,29 @@ The object's position relative to the world on the X axis.
 ### `GameObject.transformY` -> float
 
 The object's position relative to the world on the Y axis.
+
+### `GameObject.transformZ` -> float
+
+The object's position relative to the world on the Z axis.
+
+### `GameObject.scaleX` -> float
+
+The object's scale on the X axis.
+
+### `GameObject.scaleY` -> float
+
+The object's scale on the Y axis.
+
+### `GameObject.scaleZ` -> float
+
+The object's scale on the Z axis.
+
+## Events
+
+### `GameObject.onPickUp`
+
+Fired when the GameObject is picked up by the player.
+
+### `GameObject.onDrop`
+
+Fired when the player drops the GameObject.
