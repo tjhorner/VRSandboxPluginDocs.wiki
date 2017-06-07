@@ -12,15 +12,9 @@ plugin.version = "0.0.1"
 
 function onload()
   local cube = game.getGameObject("Cube")
-  cube.name = "Cube BUT WITH LUA"
-
-  print(game.plugins)
 
   print("Got game object: " .. cube.name)
   print("Is cube throwable? ", cube.isThrowable)
-  print(self)
-
-  cube.transformZ = 2
 
   local beingHeld = false
   
