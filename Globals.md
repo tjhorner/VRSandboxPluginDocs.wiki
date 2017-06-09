@@ -49,6 +49,18 @@ local sphere = game.createPrimitive("Good sphere", "Sphere")
 print(sphere.name) -- "Good sphere"
 ```
 
+### `game.importModel(modelPath)` -> [[GameObject]]
+
+Import an OBJ model relative to your plugin's directory, attach it to a new [[GameObject]], and return that [[GameObject]].
+
+#### Example
+
+```lua
+-- You would have CoolThing.obj in your plugin's directory
+local thing = game.importObject("CoolThing.obj")
+thing.setScaleFactor(5)
+```
+
 ## Properties
 
 ### `game.plugins` -> List<Plugin>
