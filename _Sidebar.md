@@ -1,5 +1,7 @@
-#### Lua Reference
+#### Guides
+- [[Getting Started]]
 
+#### Lua Reference
 - [[Globals]]
   - [[game|Globals#game]]
   - [[plugin|Globals#plugin]]
