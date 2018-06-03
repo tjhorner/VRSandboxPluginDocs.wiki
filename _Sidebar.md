@@ -5,5 +5,5 @@
   - [[plugin|Globals#plugin]]
 - [[GameObject]]
 
-#### Example Plugins
+#### [[Example Plugins|Examples]]
 - [[Crazy Box|Examples#crazy-box]]
